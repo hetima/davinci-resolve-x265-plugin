@@ -26,3 +26,18 @@ git submodule update --init --recursive
 ```text
 build/plugin/bin/Release/
 ```
+
+## References
+
+このリポジトリの初期実装は、以下のリポジトリを参照しています。
+
+- [gdaswani/x265_encoder](https://github.com/gdaswani/x265_encoder)
+- [gdaswani/x265_encoder_10b](https://github.com/gdaswani/x265_encoder_10b)
+
+上記 2 つのリポジトリは、Blackmagic Design の `x264_encoder_plugin` sample をベースにした DaVinci Resolve Studio 用 x265 IOPlugin 実装です。
+
+## License
+
+このリポジトリは GPL-2.0 ライセンスです。詳細は [LICENSE](LICENSE) を参照してください。
+
+x265 は GPL-2.0 ライセンスです。詳細は `third_party/x265/COPYING` を参照してください。
